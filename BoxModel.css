@@ -1,0 +1,60 @@
+*{
+    padding: 0%;
+    margin: 0%;
+}
+
+.container{
+    background-color: burlywood;
+    height: 300px;
+    width: 350px;
+
+    /*padding: 20px;*/
+
+    /*padding-left: 20px;
+    padding-top: 10px;
+    padding-right: 15px;
+    padding-bottom: 10px;
+    4 values=====top right left bottom0
+    3 values======top right/left bottom*/
+
+    padding: 10px 15px 20px 25px;
+}
+
+.container2{
+    background-color:steelblue;
+    height: 200px;
+    width: 250px;
+    margin: 20px 10px;
+    padding: 10px;
+    border:6px solid black;
+}
+
+.container >h1{
+
+    /*padding===inside the box-----psace between the content and the border */
+    /*margin====overall container----outside the border,seperating the emelemnt from adjacent elements */
+    border: 2px black;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    border-style: solid;
+}
+
+.container{
+    padding: 10px 15px 20px 25px;
+    border: 7px yellow;
+    border-style: dotted;
+}
+
+.box1{
+    height: 100px;
+    width: 150px;
+    background-color: white;
+    border: 6px solid black;
+}
+
+.box2{
+    height: 100px;
+    width: 150px;
+    background-color: white;
+    border: 6px solid black;
+}
